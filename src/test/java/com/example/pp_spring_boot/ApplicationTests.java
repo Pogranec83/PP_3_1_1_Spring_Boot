@@ -1,4 +1,4 @@
-package com.example.PP_3_1_1_SpringBoot;
+package com.example.pp_spring_boot;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

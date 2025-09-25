@@ -1,0 +1,38 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<html dir="ltr" lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пользователи</title>
+    <style>
+        table th, table td {padding: 5px;}
+        .row  {
+            font-style: italic;
+        }
+        .even-row {
+            color: #4a8c0a;
+        }
+    </style>
+</head>
+<body>
+<h1>Таблица пользователей</h1>
+<table border="5">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Surname</th>
+        <th>Страница пользователя</th>
+    </tr>
+    <tr th:each="user, state : ${person}"
+        class="row" th:classappend="${state.odd}? 'even-row'">
+        <td th:text="${user.id}">Id</td>
+        <td th:text="${user.name}">Name</td>
+        <td th:text="${user.surname}">Surname</td>
+        <td><a th:href="@{/users/show(id=${user.getId()})}">Страница пользователя</a></td>
+    </tr>
+</table>
+<br/>
+<hr/>
+<a href="/users/new">Создать нового пользователя</a>
+</body>
+</html>
