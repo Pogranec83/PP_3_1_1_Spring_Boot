@@ -1,13 +1,13 @@
-package web.controller;
+package com.example.pp_spring_boot.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
-import web.model.User;
-import web.service.UsersService;
+import com.example.pp_spring_boot.model.User;
+import com.example.pp_spring_boot.service.UsersService;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 @Controller
 @RequestMapping("/users")

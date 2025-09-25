@@ -1,6 +1,6 @@
-package web.service;
+package com.example.pp_spring_boot.service;
 
-import web.model.User;
+import com.example.pp_spring_boot.model.User;
 
 import java.util.List;
 

@@ -1,6 +1,6 @@
-package web.DAO;
+package com.example.pp_spring_boot.DAO;
 
-import web.model.User;
+import com.example.pp_spring_boot.model.User;
 
 import java.util.List;
 

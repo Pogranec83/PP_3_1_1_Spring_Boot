@@ -1,9 +1,9 @@
-package web.service;
+package com.example.pp_spring_boot.service;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import web.DAO.UsersDAO;
-import web.model.User;
+import com.example.pp_spring_boot.DAO.UsersDAO;
+import com.example.pp_spring_boot.model.User;
 
 import java.util.List;
 

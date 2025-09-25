@@ -1,6 +1,4 @@
-package com.example.PP_3_1_1_SpringBoot.model;
-
-import static org.junit.jupiter.api.Assertions.*;
+package com.example.pp_spring_boot.model;
 
 class UserTest {
 
